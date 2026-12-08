@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c.svg)](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c)
+[![rank](https://make.fun/badge/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c/ifulchina-ops/astral-age-sprint-20261207/rank.svg)](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c)
+[![reward](https://make.fun/badge/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c/ifulchina-ops/astral-age-sprint-20261207/reward.svg)](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c)
+
 # Astral Age Sprint — One Minute
 
 [![make.fun bounty](https://img.shields.io/badge/make.fun-u--gentle--panda--11--7394--astral--age--sprint--one--minute--cc1ccc1c-7c3aed)](https://make.fun/bounties/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c)
